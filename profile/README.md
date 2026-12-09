@@ -26,4 +26,4 @@ Nothing here is for sale. Research, education and open-source projects will use 
 3. **Open by default.** The method, the tools and the benchmark go public together, under an open licence, once the method is ready to be checked.
 4. **Independent.** Payment never changes a score.
 
-Inoku is based in Larnaka, Cyprus, founded in 2026 by [Ivan Popov](https://inoku.com/author/ivan-popov/). Contact: [hello@inoku.com](mailto:hello@inoku.com) · [inoku.com](https://inoku.com/) · [LinkedIn](https://www.linkedin.com/company/inoku-labs/)
+Inoku is based in Larnaka, Cyprus, founded in 2026 by [Ivan Popov](https://inoku.com/author/ivan-popov/). Contact: [hello@inoku.com](mailto:hello@inoku.com) · [inoku.com](https://inoku.com/) · [LinkedIn](https://www.linkedin.com/company/inoku-labs/) · [X](https://x.com/inokulabs)
